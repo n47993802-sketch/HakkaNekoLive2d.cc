@@ -74,6 +74,8 @@ globalThis.FANART_CONFIG = {
   fallbackR18Works: ["SPOILER_GRZf2lqaEAAQ25z.png"],
 
   metadata: {
+
+    "ハッピーハロウィン0.png": { title: "萬聖節貓球小公主", artist: "被貓咬" },
     "HalloweenBall.webm": { title: "萬聖節貓球", artist: "千代剎那" },
     "001.webp": { title: "貓球早安", artist: "千代剎那" },
     "002.webp": { title: "卡咪日常", artist: "千代剎那" },
@@ -84,6 +86,9 @@ globalThis.FANART_CONFIG = {
     "20250819_180419.jpg": { title: "卡貓日常01", artist: "紅妻" },
     "image-72.png": { title: "卡貓威士忌01", artist: "紅妻" },
     "image-153.png": { title: "卡貓威士忌02", artist: "紅妻" },
+    "阿卡咪暴打.gif": { title: "阿卡咪暴打", artist: "紅妻" },
+    "ae902f36c03e15ac.gif": { title: "貓球暴打", artist: "紅妻" },
+    "火箭阿卡貓.gif": { title: "火箭阿卡貓", artist: "紅妻" },
     "image-130.png": { title: "卡貓捲捲01", artist: "零夜" },
     "image-86.png": { title: "卡貓捲捲02", artist: "零夜" },
     "5719ea4d92f89b6455a93a54aa4751c4.jpg": { title: "卡貓日常02", artist: "紅妻" },
@@ -92,6 +97,11 @@ globalThis.FANART_CONFIG = {
     "bdebad030675e554-1.png": { title: "卡貓與旺卡", artist: "莉比Ribi" },
     "G1NzVoVbEAA4k8o.png": { title: "卡貓起司", artist: "露西" },
     "SPOILER_08.06HAKANEKO.png": { title: "卡貓招呼", artist: "醉夜" },
+    "CF9DC8A8-2D98-4893-B508-E6ABA31F080C.png": { title: "卡咪頭像", artist: "雪寶" },
+    "8ec8e128712602ea.gif": { title: "卡貓阿巴", artist: "夢囈" },
+    "1.png": { title: "卡貓不在", artist: "殘光" },
+    "188x.png": { title: "貓球咬奶嘴", artist: "水豚" },
+    "Scene1(16) (2).gif": { title: "卡貓快遞員", artist: "水豚" },
     "528HAKA.png": { title: "卡貓站著", artist: "醉夜" },
     "521.png": { title: "卡貓貓貓", artist: "醉夜" },
     "image1114.png": { title: "卡咪壓卡貓", artist: "醉夜" },
@@ -133,5 +143,6 @@ globalThis.FANART_CONFIG = {
     "269867694_1095342151297295_510495036797643692_n.png": { title: "卡貓指認", artist: "-" },
     "727075_520415.webp": { title: "卡貓日常", artist: "-" },
     "937267_332409.webp": { title: "卡貓與莉比", artist: "-" },
+    "開頭Loading.mp4": { title: "卡貓Loading", artist: "-" }
   },
 };
