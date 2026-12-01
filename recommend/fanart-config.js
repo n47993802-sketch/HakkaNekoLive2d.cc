@@ -74,15 +74,18 @@ globalThis.FANART_CONFIG = {
   fallbackR18Works: ["SPOILER_GRZf2lqaEAAQ25z.png"],
 
   metadata: {
-
-    "ハッピーハロウィン0.png": { title: "萬聖節貓球小公主", artist: "被貓咬" },
+    "727075_520415.webp": { title: "卡貓表演圖(參考)", artist: "-" },
+    "卡咪三視圖(參考).png": { title: "卡咪三視圖(參考)", artist: "-" },
+    "貓球三視圖(參考).png": { title: "貓球三視圖(參考)", artist: "-" },
+    "491591_543227.webp": { title: "口袋棋兵_卡貓", artist: "紅妻" },
+    "956504_581535.webp": { title: "口袋棋兵_卡咪", artist: "紅妻" },
+    "口袋棋兵_貓球.png": { title: "口袋棋兵_貓球", artist: "紅妻" },
     "HalloweenBall.webm": { title: "萬聖節貓球", artist: "千代剎那" },
     "001.webp": { title: "貓球早安", artist: "千代剎那" },
     "002.webp": { title: "卡咪日常", artist: "千代剎那" },
+    "ハッピーハロウィン0.png": { title: "萬聖節貓球小公主", artist: "被貓咬" },
     "679139_474541.webp": { title: "卡咪招呼", artist: "玻璃姬" },
     "538256_371801.webp": { title: "卡咪躺床", artist: "紅妻" },
-    "491591_543227.webp": { title: "卡貓小奇兵", artist: "紅妻" },
-    "956504_581535.webp": { title: "卡咪小奇兵", artist: "紅妻" },
     "20250819_180419.jpg": { title: "卡貓日常01", artist: "紅妻" },
     "image-72.png": { title: "卡貓威士忌01", artist: "紅妻" },
     "image-153.png": { title: "卡貓威士忌02", artist: "紅妻" },
@@ -141,7 +144,6 @@ globalThis.FANART_CONFIG = {
     "271547113_622588798982716_5809758542855596518_n.jpg": { title: "卡貓指責", artist: "-" },
     "271527261_251957000392083_230732011875087283_n.jpg": { title: "卡貓害怕", artist: "-" },
     "269867694_1095342151297295_510495036797643692_n.png": { title: "卡貓指認", artist: "-" },
-    "727075_520415.webp": { title: "卡貓日常", artist: "-" },
     "937267_332409.webp": { title: "卡貓與莉比", artist: "-" },
     "開頭Loading.mp4": { title: "卡貓Loading", artist: "-" }
   },
